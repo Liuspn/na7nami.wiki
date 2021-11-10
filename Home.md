@@ -2,12 +2,12 @@ Welcome to the na7nami wiki!
 
 # Introduction
 This is our agile project, our group is (no.22)
-* ENZO
-* Paco
-* Seto
-* William
+* ENZO(Liu shipeng)
+* Paco(Zhu zhaoyang)
+* Seto(Kuang hui)
+* William(Sheng zhijing)
 
-##a
+#a
 
 [literation2](https://we.tl/t-us9FC8NyWy)
 
@@ -23,7 +23,8 @@ This is our agile project, our group is (no.22)
 |AYIGU|CEO|Leader|H|H|Coordinating company affairs and planning the company's future development|Daily Wechat message|
 |CIBA|Accountant|Financial Auditor|H|L|Reasonably arrange company expenses and income|Weekly via email|
 
-##c
+#c
 
-##d
+#d
 [Gantt chart](https://we.tl/t-eLhSOjgwys)
+
