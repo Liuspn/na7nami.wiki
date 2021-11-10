@@ -1,0 +1,25 @@
+Welcome to the na7nami wiki!
+
+# Introduction
+This is our agile project, our group is (no.22)
+* ENZO
+* Paco
+* Seto
+* William
+
+##a
+[Gantt chart](https://we.tl/t-eLhSOjgwys)
+
+[literation2](https://we.tl/t-us9FC8NyWy)
+
+[literation3](https://we.tl/t-XUcVtJEFHb)
+
+[literation1](https://we.tl/t-ZvA54iDo4u)
+
+## Stakeholder register
+
+|Name| Title|Role | Power|Interest|Requirement|Communication|
+|--|--|--|--|--|--|--|
+|SHAKEIT|Senior Developer|Medical Product Developer|L|H|In the case of sufficient funds and raw materials, a special drug will be developed within half a year|Weekly via email|
+|AYIGU|CEO|Leader|H|H|Coordinating company affairs and planning the company's future development|Daily Wechat message|
+|CIBA|Accountant|Financial Auditor|H|L|Reasonably arrange company expenses and income|Weekly via email|
