@@ -28,5 +28,5 @@ This is our agile project, our group is (no.22)
 # d Gantt chart
 [Gantt chart](https://we.tl/t-eLhSOjgwys)
 
-# f
+# f[Resource Requirement ](https://we.tl/t-7dtsD3gXHj)
 
