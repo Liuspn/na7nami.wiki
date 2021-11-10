@@ -9,11 +9,11 @@ This is our agile project, our group is (no.22)
 
 # a
 
-[literation2](https://we.tl/t-us9FC8NyWy)
+[lteration2](https://we.tl/t-us9FC8NyWy)
 
-[literation3](https://we.tl/t-XUcVtJEFHb)
+[lteration3](https://we.tl/t-XUcVtJEFHb)
 
-[literation1](https://we.tl/t-ZvA54iDo4u)
+[lteration1](https://we.tl/t-ZvA54iDo4u)
 
 ## b Stakeholder register
 
