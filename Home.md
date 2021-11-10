@@ -8,7 +8,6 @@ This is our agile project, our group is (no.22)
 * William
 
 ##a
-[Gantt chart](https://we.tl/t-eLhSOjgwys)
 
 [literation2](https://we.tl/t-us9FC8NyWy)
 
@@ -23,3 +22,8 @@ This is our agile project, our group is (no.22)
 |SHAKEIT|Senior Developer|Medical Product Developer|L|H|In the case of sufficient funds and raw materials, a special drug will be developed within half a year|Weekly via email|
 |AYIGU|CEO|Leader|H|H|Coordinating company affairs and planning the company's future development|Daily Wechat message|
 |CIBA|Accountant|Financial Auditor|H|L|Reasonably arrange company expenses and income|Weekly via email|
+
+##c
+
+##d
+[Gantt chart](https://we.tl/t-eLhSOjgwys)
