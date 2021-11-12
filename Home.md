@@ -28,7 +28,7 @@ https://we.tl/t-gIslJsMpy7
 |HgNIANG|Service|market|L|L|Answer customer questions and introduce products|Daily Wechat contact|
 
 # c three different people
-
+https://we.tl/t-p1RI93xkfz
 # d Gantt chart
 https://we.tl/t-VM6pdhCeUD
 
