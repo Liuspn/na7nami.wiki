@@ -32,7 +32,6 @@ This is our agile project, our group is (no.22)
 (https://we.tl/t-7dtsD3gXHj)
 
 # g Risk Register
-https://we.tl/t-jLVw0RaZTZ
-
+https://we.tl/t-O8uVZv5niL
 # h Test results template
 https://we.tl/t-kOECXkDz5O
