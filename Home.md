@@ -26,7 +26,7 @@ This is our agile project, our group is (no.22)
 # c three different people
 
 # d Gantt chart
-[Gantt chart](https://we.tl/t-eLhSOjgwys)
+https://we.tl/t-VM6pdhCeUD
 
 # f Resource Requirement 
 (https://we.tl/t-7dtsD3gXHj)
